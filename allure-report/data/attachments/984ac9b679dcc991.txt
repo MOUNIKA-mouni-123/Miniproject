@@ -1,0 +1,6 @@
+Total links found: 5
+1: Rediff Home
+2: Sign In
+3: terms and conditions
+4: privacy policy
+Child Window Title: Terms and Conditions

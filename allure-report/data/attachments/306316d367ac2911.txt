@@ -1,0 +1,8 @@
+
+Total links in Create Rediffmail account: 5
+Link 1: Rediff Home
+Link 2: Sign In
+Link 3: terms and conditions
+Link 4: privacy policy
+
+Child window title: Terms and Conditions

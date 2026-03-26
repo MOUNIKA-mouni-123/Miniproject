@@ -1,0 +1,3 @@
+--- Test Run Started: 2026-03-16_17-51 ---
+Child window title: Terms and Conditions
+Video saved at: C:\Users\2472711\OneDrive - Cognizant\Desktop\Miniproject_Multiplewindow\videos\ec9aabf8acf837d01705453adc502c3a.webm
